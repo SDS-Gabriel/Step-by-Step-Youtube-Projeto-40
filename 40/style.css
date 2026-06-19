@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body { height: 100vh; display: flex; align-items: center; justify-content: center; background: #eef2f3; }
+
+/* Esconde o checkbox padrão do navegador */
+input[type="checkbox"] { display: none; }
+
+label { display: flex; align-items: center; cursor: pointer; }
+
+/* O quadrado do checkbox customizado */
+.box {
+  width: 25px; height: 25px;
+  border: 2px solid #4070f4;
+  border-radius: 5px;
+  display: flex; align-items: center; justify-content: center;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.box i { opacity: 0; color: #fff; transition: 0.3s; }
+
+.text { font-size: 18px; color: #333; }
+
+/* Quando o input é marcado (checked) */
+input[type="checkbox"]:checked + label .box {
+  background: #4070f4;
+  border-color: #4070f4;
+}
+
+input[type="checkbox"]:checked + label .box i { opacity: 1; }
